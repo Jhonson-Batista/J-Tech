@@ -1,0 +1,6 @@
+@Tienda_de_celulares__J_Tech_HostAddress = http://localhost:5067
+
+GET {{Tienda_de_celulares__J_Tech_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
